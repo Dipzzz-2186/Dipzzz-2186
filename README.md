@@ -24,5 +24,4 @@
 ---
 
 ### 📫 Kontak & Tautan
-- **LinkedIn:** [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
-- **Email:** emailkamu@domain.com
+- **Email:** nadhiefyogar@gmail.com
